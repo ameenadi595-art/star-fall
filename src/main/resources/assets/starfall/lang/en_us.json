@@ -1,0 +1,10 @@
+{
+  "item.starfall.star_remote": "Star Remote",
+  "skill.starfall.beam": "Comet Beam",
+  "skill.starfall.seven": "Seven Stars",
+  "message.starfall.mode": "Skill: %s",
+  "message.starfall.op_only": "Only operators can use this",
+  "message.starfall.busy": "Your previous strike is still running",
+  "message.starfall.no_target": "Aim at a block within 128 blocks",
+  "tooltip.starfall.help": "Right-click: fire. Sneak + right-click: switch skill"
+}

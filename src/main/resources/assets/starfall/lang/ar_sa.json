@@ -1,0 +1,10 @@
+{
+  "item.starfall.star_remote": "جهاز التحكم بالنجوم",
+  "skill.starfall.beam": "شعاع المذنب",
+  "skill.starfall.seven": "النجوم السبعة",
+  "message.starfall.mode": "المهارة: %s",
+  "message.starfall.op_only": "هذا الجهاز للمشرفين فقط",
+  "message.starfall.busy": "ضربتك السابقة لم تنته بعد",
+  "message.starfall.no_target": "صوّب على بلوك ضمن 128 بلوك",
+  "tooltip.starfall.help": "زر أيمن: إطلاق. التسلل + زر أيمن: تبديل المهارة"
+}
